@@ -19,5 +19,5 @@ A React.js based e-commerce web application inspired by Amazon and Flipkart.
 - REST API
 
 ## Login Credentials
-- Username: rahul
-- Password: rahul@2021
+- Username: ashok
+- Password: ashok@2025

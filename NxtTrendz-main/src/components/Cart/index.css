@@ -1,0 +1,98 @@
+.cart-container {
+  display: flex;
+  justify-content: center;
+  min-height: 75vh;
+}
+
+@media screen and (min-width: 768px) {
+  .cart-container {
+    min-height: 90vh;
+  }
+}
+
+.cart-content-container {
+  display: flex;
+  flex-direction: column;
+  width: 90%;
+  max-width: 1110px;
+}
+
+@media screen and (min-width: 768px) {
+  .cart-content-container {
+    width: 80%;
+    max-width: 1110px;
+  }
+}
+
+.cart-heading {
+  color: #3e4c59;
+  font-family: 'Roboto';
+  font-size: 24px;
+  font-weight: 700;
+}
+
+@media screen and (min-width: 768px) {
+  .cart-heading {
+    font-size: 48px;
+  }
+}
+.checkout-button{
+  width: 100%;
+  background-color: #0b69ff;
+  height: 30px;
+  border-radius: 10px;
+  border: none;
+  color: white;
+}
+/* Write your CSS here */
+.remove-all-button {
+  background-color: transparent;
+  border: none;
+  color: #0b69ff;
+  font-weight: bold;
+  align-self: flex-end;
+  font-size: 25px;
+  cursor: pointer;
+}
+.checkout-container {
+  display: flex;
+  flex-direction: column;
+  align-self: flex-end;
+  width: 50%;
+}
+.total-text {
+  font-size: 18px;
+  padding: 0;
+  margin: 0;
+  color: #616e7c;
+}
+.length-text {
+  padding: 0;
+  margin: 0;
+  margin-bottom: 20px;
+  color: #616e7c;
+}
+.total-amount-text {
+  color: #171f46;
+}
+@media screen and (min-width:768px){
+  .checkout-container{
+    width: 30%;
+  }
+  .total-text{
+    font-size: 25px;
+    font-weight: 500;
+  }
+  .total-amount-text{
+    font-size: 30px;
+    font-weight: 750;
+  }
+  .length-text{
+    font-size: 20px;
+  }
+  .checkout-button{
+    width: 30%;
+    align-self: flex-end;
+    height: 40px;
+  }
+}
